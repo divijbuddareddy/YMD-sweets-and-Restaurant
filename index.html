@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>YMD Sweets & Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--maroon:#5A0F1A;
+--gold:#D4AF37;
+--cream:#FFF8E7;
+--brown:#3B2314;
+--saffron:#FFB347;
+--white:#ffffff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+overflow-x:hidden;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:var(--gold);
+border-radius:20px;
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(90,15,26,.95);
+
+backdrop-filter:blur(15px);
+
+z-index:9999;
+
+}
+
+.logo{
+
+font-family:'Cinzel',serif;
+
+font-size:38px;
+
+font-weight:700;
+
+color:var(--gold);
+
+}
+
+.nav-links{
+
+display:flex;
+gap:35px;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+position:relative;
+
+overflow:hidden;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+background:
+linear-gradient(
+135deg,
+#5A0F1A,
+#7B1025,
+#5A0F1A
+);
+
+}
+
+/* FLOATING SWEETS */
+
+.sweet{
+
+position:absolute;
+
+font-size:45px;
+
+animation:floatSweet 8s infinite ease-in-out;
+
+opacity:.8;
+
+}
+
+.s1{
+top:15%;
+left:10%;
+}
+
+.s2{
+top:25%;
+right:12%;
+animation-delay:1s;
+}
+
+.s3{
+bottom:18%;
+left:15%;
+animation-delay:2s;
+}
+
+.s4{
+bottom:12%;
+right:15%;
+animation-delay:3s;
+}
+
+@keyframes floatSweet{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-30px);
+}
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+max-width:1000px;
+
+padding:20px;
+
+color:white;
+
+}
+
+.hero-tag{
+
+display:inline-block;
+
+padding:12px 28px;
+
+border:1px solid rgba(255,255,255,.3);
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+border-radius:50px;
+
+margin-bottom:25px;
+
+}
+
+.hero h1{
+
+font-family:'Cinzel',serif;
+
+font-size:110px;
+
+line-height:.9;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+color:var(--gold);
+
+display:block;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:2;
+
+max-width:850px;
+
+margin:auto;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-gold{
+
+padding:18px 36px;
+
+background:var(--gold);
+
+color:black;
+
+font-weight:600;
+
+border-radius:50px;
+
+text-decoration:none;
+
+}
+
+.btn-outline{
+
+padding:18px 36px;
+
+border:2px solid white;
+
+color:white;
+
+border-radius:50px;
+
+text-decoration:none;
+
+}
+
+/* ROYAL STRIP */
+
+.royal-strip{
+
+background:var(--gold);
+
+padding:40px;
+
+display:flex;
+
+justify-content:center;
+
+gap:90px;
+
+flex-wrap:wrap;
+
+}
+
+.royal-box{
+
+text-align:center;
+
+}
+
+.royal-box h2{
+
+font-family:'Cinzel',serif;
+
+font-size:50px;
+
+color:var(--maroon);
+
+}
+
+.royal-box p{
+
+font-weight:600;
+
+}
+
+/* SECTION */
+
+.section{
+
+padding:120px 8%;
+
+}
+
+/* MITHAI MAHAL */
+
+.mahal{
+
+display:grid;
+
+grid-template-columns:55% 45%;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.mahal-image{
+
+height:700px;
+
+border-radius:40px;
+
+overflow:hidden;
+
+box-shadow:0 25px 60px rgba(0,0,0,.12);
+
+}
+
+.mahal-image img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+.mahal-content h5{
+
+letter-spacing:4px;
+
+color:var(--saffron);
+
+margin-bottom:15px;
+
+}
+
+.mahal-content h2{
+
+font-family:'Cinzel',serif;
+
+font-size:75px;
+
+line-height:1;
+
+color:var(--maroon);
+
+margin-bottom:25px;
+
+}
+
+.mahal-content p{
+
+line-height:2;
+
+color:#555;
+
+margin-bottom:20px;
+
+}
+
+.quote-card{
+
+background:white;
+
+padding:30px;
+
+border-left:5px solid var(--gold);
+
+border-radius:20px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+}
+
+/* CATEGORY COURT */
+
+.court-title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.court-title h2{
+
+font-family:'Cinzel',serif;
+
+font-size:75px;
+
+color:var(--maroon);
+
+}
+
+.court-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+}
+
+.court-card{
+
+background:white;
+
+padding:40px;
+
+border-radius:30px;
+
+text-align:center;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.court-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.court-icon{
+
+font-size:50px;
+
+margin-bottom:15px;
+
+}
+
+.court-card h3{
+
+font-family:'Cinzel',serif;
+
+color:var(--maroon);
+
+margin-bottom:10px;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+.mahal{
+grid-template-columns:1fr;
+}
+
+.court-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero h1{
+font-size:70px;
+}
+
+}
+
+@media(max-width:768px){
+
+.nav-links{
+display:none;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+font-size:15px;
+}
+
+.court-grid{
+grid-template-columns:1fr;
+}
+
+.mahal-content h2{
+font-size:45px;
+}
+
+.court-title h2{
+font-size:45px;
+}
+
+.mahal-image{
+height:450px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+YMD
+</div>
+
+<div class="nav-links">
+
+<a href="#home">Home</a>
+<a href="#mahal">About</a>
+<a href="#court">Categories</a>
+<a href="#menu">Menu</a>
+
+</div>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="sweet s1">🍬</div>
+<div class="sweet s2">🍮</div>
+<div class="sweet s3">🍩</div>
+<div class="sweet s4">🍨</div>
+
+<div class="hero-content">
+
+<div class="hero-tag">
+PURE VEG • SWEETS • FAMILY RESTAURANT
+</div>
+
+<h1>
+
+YMD
+
+<span>SWEETS MAHAL</span>
+
+</h1>
+
+<p>
+
+Experience authentic Indian flavors, premium sweets,
+traditional thalis, South Indian specialties, snacks,
+pizza and refreshing beverages under one royal roof.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn-gold">
+Explore Menu
+</a>
+
+<a href="tel:09039212483" class="btn-outline">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="royal-strip">
+
+<div class="royal-box">
+<h2>50+</h2>
+<p>Veg Dishes</p>
+</div>
+
+<div class="royal-box">
+<h2>20+</h2>
+<p>Sweets</p>
+</div>
+
+<div class="royal-box">
+<h2>10+</h2>
+<p>Thali Options</p>
+</div>
+
+<div class="royal-box">
+<h2>100%</h2>
+<p>Pure Veg</p>
+</div>
+
+</div>
+
+<section class="section" id="mahal">
+
+<div class="mahal">
+
+<div class="mahal-image">
+
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1800&auto=format&fit=crop">
+
+</div>
+
+<div class="mahal-content">
+
+<h5>WELCOME TO YMD</h5>
+
+<h2>
+
+THE ROYAL
+VEG EXPERIENCE
+
+</h2>
+
+<p>
+
+From rich Indian curries and thalis to crispy dosas,
+delicious snacks and traditional sweets, YMD offers
+a complete family dining experience.
+
+</p>
+
+<p>
+
+Every dish is prepared with authentic flavors and
+fresh ingredients to deliver unforgettable taste.
+
+</p>
+
+<div class="quote-card">
+
+👑 "Where every meal feels like a royal feast."
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="court">
+
+<div class="court-title">
+
+<h2>
+
+ROYAL FOOD COURT
+
+</h2>
+
+</div>
+
+<div class="court-grid">
+
+<div class="court-card">
+
+<div class="court-icon">🍬</div>
+
+<h3>Sweets</h3>
+
+<p>
+Gulab Jamun, Rasgulla, Kaju Katli and more.
+</p>
+
+</div>
+
+<div class="court-card">
+
+<div class="court-icon">🍽️</div>
+
+<h3>Thali</h3>
+
+<p>
+Normal, Special and Deluxe Thalis.
+</p>
+
+</div>
+
+<div class="court-card">
+
+<div class="court-icon">🥞</div>
+
+<h3>South Indian</h3>
+
+<p>
+Dosa, Uttapam, Idli and more.
+</p>
+
+</div>
+
+<div class="court-card">
+
+<div class="court-icon">🍛</div>
+
+<h3>Main Course</h3>
+
+<p>
+Paneer, Dal, Veg Curries and Combos.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 2 STARTS HERE -->
+<section class="section" id="menu">
+
+<div class="court-title">
+
+<h2>
+ROYAL MENU DARBAR
+</h2>
+
+<p style="
+max-width:900px;
+margin:auto;
+margin-top:15px;
+line-height:2;
+color:#666;
+">
+Explore an extensive collection of sweets, thalis, South Indian specialties,
+Punjabi delicacies, snacks, beverages and family favorites.
+</p>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="royal-search">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search sweets, dosa, paneer, thali..."
+>
+
+</div>
+
+<!-- SWEETS MAHAL -->
+
+<div class="darbar-section">
+
+<div class="darbar-left">
+
+<span class="darbar-number">
+01
+</span>
+
+<h2>
+MITHAI MAHAL
+</h2>
+
+<p>
+Traditional Indian sweets prepared fresh every day.
+</p>
+
+</div>
+
+<div class="darbar-right">
+
+<div class="food-card">
+<h3>Gulab Jamun</h3>
+<span>₹20</span>
+</div>
+
+<div class="food-card">
+<h3>Rasgulla</h3>
+<span>₹20</span>
+</div>
+
+<div class="food-card">
+<h3>Kaju Katli</h3>
+<span>₹600/kg</span>
+</div>
+
+<div class="food-card">
+<h3>Milk Cake</h3>
+<span>₹420/kg</span>
+</div>
+
+<div class="food-card">
+<h3>Kalakand</h3>
+<span>₹420/kg</span>
+</div>
+
+<div class="food-card">
+<h3>Besan Laddu</h3>
+<span>₹380/kg</span>
+</div>
+
+<div class="food-card">
+<h3>Motichoor Laddu</h3>
+<span>₹420/kg</span>
+</div>
+
+<div class="food-card">
+<h3>Jalebi</h3>
+<span>₹320/kg</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- SWEET BANNER -->
+
+<div class="royal-banner">
+
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1800&auto=format&fit=crop">
+
+<div class="banner-overlay">
+
+<h2>
+Taste Of Tradition
+</h2>
+
+</div>
+
+</div>
+
+<!-- THALI DARBAR -->
+
+<div class="darbar-section">
+
+<div class="darbar-left">
+
+<span class="darbar-number">
+02
+</span>
+
+<h2>
+THALI DARBAR
+</h2>
+
+<p>
+Complete meals crafted for every appetite.
+</p>
+
+</div>
+
+<div class="darbar-right">
+
+<div class="food-card">
+<h3>Mini Thali</h3>
+<span>₹120</span>
+</div>
+
+<div class="food-card">
+<h3>Regular Thali</h3>
+<span>₹180</span>
+</div>
+
+<div class="food-card">
+<h3>Special Thali</h3>
+<span>₹250</span>
+</div>
+
+<div class="food-card">
+<h3>Deluxe Thali</h3>
+<span>₹320</span>
+</div>
+
+<div class="food-card">
+<h3>Paneer Thali</h3>
+<span>₹280</span>
+</div>
+
+<div class="food-card">
+<h3>Family Thali</h3>
+<span>₹550</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- SOUTH INDIAN -->
+
+<div class="darbar-section">
+
+<div class="darbar-left">
+
+<span class="darbar-number">
+03
+</span>
+
+<h2>
+SOUTH INDIAN STREET
+</h2>
+
+<p>
+Authentic South Indian breakfast and snacks.
+</p>
+
+</div>
+
+<div class="darbar-right">
+
+<div class="food-card">
+<h3>Plain Dosa</h3>
+<span>₹70</span>
+</div>
+
+<div class="food-card">
+<h3>Masala Dosa</h3>
+<span>₹90</span>
+</div>
+
+<div class="food-card">
+<h3>Paneer Dosa</h3>
+<span>₹130</span>
+</div>
+
+<div class="food-card">
+<h3>Onion Uttapam</h3>
+<span>₹110</span>
+</div>
+
+<div class="food-card">
+<h3>Tomato Uttapam</h3>
+<span>₹120</span>
+</div>
+
+<div class="food-card">
+<h3>Idli Sambhar</h3>
+<span>₹60</span>
+</div>
+
+<div class="food-card">
+<h3>Vada Sambhar</h3>
+<span>₹70</span>
+</div>
+
+<div class="food-card">
+<h3>Combo South Indian Plate</h3>
+<span>₹180</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- PUNJABI COURT -->
+
+<div class="royal-banner">
+
+<img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1800&auto=format&fit=crop">
+
+<div class="banner-overlay">
+
+<h2>
+Punjabi Court
+</h2>
+
+</div>
+
+</div>
+
+<div class="darbar-section">
+
+<div class="darbar-left">
+
+<span class="darbar-number">
+04
+</span>
+
+<h2>
+PUNJABI COURT
+</h2>
+
+<p>
+Rich curries and flavorful North Indian dishes.
+</p>
+
+</div>
+
+<div class="darbar-right">
+
+<div class="food-card">
+<h3>Paneer Butter Masala</h3>
+<span>₹240</span>
+</div>
+
+<div class="food-card">
+<h3>Shahi Paneer</h3>
+<span>₹240</span>
+</div>
+
+<div class="food-card">
+<h3>Kadai Paneer</h3>
+<span>₹250</span>
+</div>
+
+<div class="food-card">
+<h3>Palak Paneer</h3>
+<span>₹230</span>
+</div>
+
+<div class="food-card">
+<h3>Dal Fry</h3>
+<span>₹140</span>
+</div>
+
+<div class="food-card">
+<h3>Dal Tadka</h3>
+<span>₹160</span>
+</div>
+
+<div class="food-card">
+<h3>Mix Veg</h3>
+<span>₹180</span>
+</div>
+
+<div class="food-card">
+<h3>Veg Kolhapuri</h3>
+<span>₹220</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- SNACKS CHOWK -->
+
+<div class="darbar-section">
+
+<div class="darbar-left">
+
+<span class="darbar-number">
+05
+</span>
+
+<h2>
+SNACKS CHOWK
+</h2>
+
+<p>
+Fast food, sandwiches, pizza and café favorites.
+</p>
+
+</div>
+
+<div class="darbar-right">
+
+<div class="food-card">
+<h3>Veg Sandwich</h3>
+<span>₹80</span>
+</div>
+
+<div class="food-card">
+<h3>Cheese Sandwich</h3>
+<span>₹120</span>
+</div>
+
+<div class="food-card">
+<h3>Veg Burger</h3>
+<span>₹90</span>
+</div>
+
+<div class="food-card">
+<h3>Cheese Burger</h3>
+<span>₹130</span>
+</div>
+
+<div class="food-card">
+<h3>Margherita Pizza</h3>
+<span>₹180</span>
+</div>
+
+<div class="food-card">
+<h3>Veg Loaded Pizza</h3>
+<span>₹240</span>
+</div>
+
+<div class="food-card">
+<h3>French Fries</h3>
+<span>₹90</span>
+</div>
+
+<div class="food-card">
+<h3>Cheese Fries</h3>
+<span>₹130</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.royal-search{
+max-width:800px;
+margin:0 auto 80px;
+}
+
+.royal-search input{
+width:100%;
+padding:22px;
+border:none;
+outline:none;
+border-radius:60px;
+background:white;
+font-size:16px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.darbar-section{
+display:grid;
+grid-template-columns:30% 70%;
+gap:40px;
+margin-bottom:120px;
+}
+
+.darbar-number{
+font-family:'Cinzel',serif;
+font-size:90px;
+color:var(--gold);
+display:block;
+}
+
+.darbar-left h2{
+font-family:'Cinzel',serif;
+font-size:55px;
+color:var(--maroon);
+margin-bottom:15px;
+}
+
+.darbar-left p{
+line-height:2;
+color:#666;
+}
+
+.darbar-right{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+}
+
+.food-card{
+background:white;
+padding:24px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.4s;
+border-left:5px solid var(--gold);
+}
+
+.food-card:hover{
+transform:translateY(-8px);
+}
+
+.food-card span{
+font-weight:700;
+color:var(--maroon);
+}
+
+.royal-banner{
+height:450px;
+overflow:hidden;
+border-radius:40px;
+position:relative;
+margin-bottom:120px;
+}
+
+.royal-banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.banner-overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:40px;
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.85)
+);
+}
+
+.banner-overlay h2{
+font-family:'Cinzel',serif;
+font-size:65px;
+color:white;
+}
+
+@media(max-width:1000px){
+
+.darbar-section{
+grid-template-columns:1fr;
+}
+
+.darbar-right{
+grid-template-columns:1fr;
+}
+
+.darbar-left h2{
+font-size:40px;
+}
+
+.banner-overlay h2{
+font-size:40px;
+}
+
+}
+
+</style>
+
+<!-- PART 3 STARTS HERE -->
+<section class="section" id="contact">
+
+<div class="court-title">
+
+<h2>
+RESERVATION MAHAL
+</h2>
+
+<p style="
+max-width:850px;
+margin:auto;
+margin-top:15px;
+line-height:2;
+color:#666;
+">
+Visit YMD Sweets & Restaurant for authentic sweets, delicious vegetarian cuisine,
+family gatherings and memorable celebrations.
+</p>
+
+</div>
+
+<div class="mahal-layout">
+
+<div class="mahal-card">
+
+<div class="mahal-badge">
+
+👑 YMD SWEETS & RESTAURANT
+
+</div>
+
+<h2>
+
+ROYAL DINING EXPERIENCE
+
+</h2>
+
+<p>
+
+Experience the perfect combination of traditional Indian sweets,
+North Indian delicacies, South Indian favorites and family dining
+under one royal roof.
+
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<h4>📍 Address</h4>
+
+<p>
+
+Sector - B, Dudhichua,<br>
+Jayant,<br>
+Madhya Pradesh 486888
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<h4>📞 Phone Number</h4>
+
+<p>
+
+09039212483
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<h4>🍽️ Specialities</h4>
+
+<p>
+
+Sweets • Thali • Punjabi • South Indian • Snacks
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<h4>🥗 Restaurant Type</h4>
+
+<p>
+
+100% Pure Vegetarian Family Restaurant
+
+</p>
+
+</div>
+
+</div>
+
+<div class="action-buttons">
+
+<a
+href="tel:09039212483"
+class="call-btn">
+
+Call Now
+
+</a>
+
+<a
+href="https://wa.me/919039212483?text=Hello%20YMD%20Sweets%20%26%20Restaurant,%20I%20would%20like%20to%20reserve%20a%20table."
+target="_blank"
+class="whatsapp-btn">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+<div class="royal-image">
+
+<img
+src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1800&auto=format&fit=crop"
+alt="YMD Restaurant">
+
+<div class="image-overlay">
+
+<h3>
+
+PURE VEG • SWEETS • FAMILY DINING
+
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- LOCATION -->
+
+<div class="location-section">
+
+<h2>
+
+VISIT OUR LOCATION
+
+</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=Jayant%20Madhya%20Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-top">
+
+<div class="footer-logo">
+
+YMD
+
+</div>
+
+<p>
+
+Sweets • Restaurant • Family Dining
+
+</p>
+
+</div>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+<a href="#mahal">About</a>
+<a href="#court">Categories</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2025 YMD Sweets & Restaurant.
+All Rights Reserved.
+
+</div>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+href="https://wa.me/919039212483?text=Hello%20YMD%20Sweets%20%26%20Restaurant"
+target="_blank"
+class="floating-whatsapp">
+
+💬
+
+</a>
+
+<!-- FLOATING CALL -->
+
+<a
+href="tel:09039212483"
+class="floating-call">
+
+📞
+
+</a>
+
+<style>
+
+/* RESERVATION MAHAL */
+
+.mahal-layout{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:50px;
+
+align-items:center;
+
+margin-top:50px;
+
+}
+
+.mahal-card{
+
+background:white;
+
+padding:60px;
+
+border-radius:35px;
+
+box-shadow:0 25px 60px rgba(0,0,0,.08);
+
+}
+
+.mahal-badge{
+
+display:inline-block;
+
+padding:12px 24px;
+
+background:#fff3d4;
+
+color:var(--maroon);
+
+border-radius:50px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.mahal-card h2{
+
+font-family:'Cinzel',serif;
+
+font-size:55px;
+
+line-height:1.1;
+
+color:var(--maroon);
+
+margin-bottom:20px;
+
+}
+
+.mahal-card p{
+
+line-height:2;
+
+color:#666;
+
+}
+
+.contact-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:15px;
+
+margin-top:30px;
+
+margin-bottom:30px;
+
+}
+
+.contact-card{
+
+background:#faf6ef;
+
+padding:20px;
+
+border-radius:18px;
+
+}
+
+.contact-card h4{
+
+color:var(--maroon);
+
+margin-bottom:10px;
+
+}
+
+.action-buttons{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+.call-btn{
+
+padding:16px 30px;
+
+background:var(--maroon);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+.whatsapp-btn{
+
+padding:16px 30px;
+
+background:#25D366;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+}
+
+/* IMAGE */
+
+.royal-image{
+
+height:750px;
+
+border-radius:35px;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.royal-image img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.image-overlay{
+
+position:absolute;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+padding:40px;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.9)
+);
+
+}
+
+.image-overlay h3{
+
+font-family:'Cinzel',serif;
+
+font-size:38px;
+
+color:white;
+
+}
+
+/* MAP */
+
+.location-section{
+
+margin-top:120px;
+
+}
+
+.location-section h2{
+
+text-align:center;
+
+font-family:'Cinzel',serif;
+
+font-size:60px;
+
+color:var(--maroon);
+
+margin-bottom:30px;
+
+}
+
+.location-section iframe{
+
+width:100%;
+
+height:500px;
+
+border:none;
+
+border-radius:35px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:var(--maroon);
+
+padding:100px 8%;
+
+text-align:center;
+
+color:white;
+
+margin-top:120px;
+
+}
+
+.footer-logo{
+
+font-family:'Cinzel',serif;
+
+font-size:85px;
+
+color:var(--gold);
+
+margin-bottom:10px;
+
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+gap:35px;
+
+flex-wrap:wrap;
+
+margin:40px 0;
+
+}
+
+.footer-links a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+.footer-bottom{
+
+opacity:.8;
+
+}
+
+/* FLOATING BUTTONS */
+
+.floating-whatsapp{
+
+position:fixed;
+
+right:25px;
+
+bottom:110px;
+
+width:75px;
+
+height:75px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(37,211,102,.35);
+
+animation:pulse 2s infinite;
+
+}
+
+.floating-call{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:75px;
+
+height:75px;
+
+background:var(--gold);
+
+color:black;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(212,175,55,.35);
+
+animation:pulse 2s infinite .5s;
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* SEARCH FILTER */
+
+@media(max-width:1100px){
+
+.mahal-layout{
+grid-template-columns:1fr;
+}
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.royal-image{
+height:450px;
+}
+
+.mahal-card h2{
+font-size:38px;
+}
+
+.footer-logo{
+font-size:55px;
+}
+
+}
+
+</style>
+
+<script>
+
+const searchInput =
+document.getElementById('searchInput');
+
+if(searchInput){
+
+searchInput.addEventListener('keyup',()=>{
+
+const value =
+searchInput.value.toLowerCase();
+
+document
+.querySelectorAll('.food-card')
+.forEach(card=>{
+
+const text =
+card.innerText.toLowerCase();
+
+card.style.display =
+text.includes(value)
+? 'flex'
+: 'none';
+
+});
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
